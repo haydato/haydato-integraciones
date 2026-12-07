@@ -1,6 +1,8 @@
+<img src="assets/haydato-icon.svg" width="64" height="64" alt="Logo de Haydato">
+
 # Integraciones de Haydato
 
-Cada conector tiene su propio repositorio, instrucciones, versiones y pruebas.
+Haydato conecta tiendas, sitios web y sistemas ERP con su API de consulta RUC para Perú. Desde este catálogo puedes encontrar el conector de tu plataforma, revisar los requisitos, descargar los paquetes disponibles y consultar sus instrucciones de instalación.
 
 | Plataforma | Repositorio | Uso |
 | --- | --- | --- |
